@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="cyberpunk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skilkri — Portfolio</title>
+    <meta name="description" content="Portfolio personal de Skilkri. Desarrollador web, proyectos y contacto." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/background.css" />
+    <link rel="stylesheet" href="css/cursor.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/buttons.css" />
+    <link rel="stylesheet" href="css/tutorial.css" />
+    <link rel="stylesheet" href="css/settings-menu.css" />
+    <link rel="stylesheet" href="css/accessibility.css" />
+    <link rel="stylesheet" href="css/terminal.css" />
+    <link rel="stylesheet" href="css/themes/business.css" />
+</head>
+
+<body>
+
+    <div id="background-grid" aria-hidden="true"></div>
+
+    <nav id="main-nav" aria-label="Navegación principal">
+        <div id="nav-brand">
+            <span class="brand-text">Skilkry</span>
+        </div>
+
+        <div id="nav-controls">
+            <button id="settings-trigger" aria-label="Abrir menú de configuración" aria-expanded="false"
+                aria-controls="settings-menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+            </button>
+
+            <div id="settings-menu" role="dialog" aria-label="Menú de sistema">
+                <a href="#" id="link-cv" class="settings-link" aria-label="Descargar Curriculum Vitae">
+                    Curriculum Vitae
+                </a>
+                <a href="https://guns.lol/skilkri" id="link-guns" class="settings-link" target="_blank"
+                    rel="noopener noreferrer" aria-label="Visitar perfil en guns.lol">
+                    guns.lol/skilkri
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <div id="terminal-window">
+            <div id="terminal-header">
+                <div class="terminal-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">daniel@terminal:~</div>
+                <div class="terminal-status">on</div>
+            </div>
+
+            <div id="terminal-body">
+                <aside id="discord-profile" class="profile-card">
+                    <div class="profile-avatar-container">
+                        <img id="discord-avatar" src="" alt="Discord Avatar" class="profile-avatar" />
+                        <div id="discord-status" class="status-indicator"></div>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="discord-name" class="profile-username">Loading...</h2>
+                        <p id="discord-tag" class="profile-tag">#0000</p>
+                        <div id="discord-activity" class="profile-activity">
+                            <span class="activity-label">STATUS</span>
+                            <p id="discord-custom-status" class="activity-text">Revisando presencia...</p>
+                        </div>
+                    </div>
+                </aside>
+
+                <div id="buttons-container">
+                    <div id="tutorial-progress" aria-label="Progreso del tutorial" aria-hidden="true">
+                        <div class="progress-dot" data-step="0"></div>
+                        <div class="progress-dot" data-step="1"></div>
+                        <div class="progress-dot" data-step="2"></div>
+                    </div>
+
+                    <button id="btn-start" class="main-btn" aria-label="Iniciar guía interactiva">
+                        Start
+                    </button>
+                    <button id="btn-about" class="main-btn" aria-label="Sobre mí">
+                        About Me
+                    </button>
+                    <button id="btn-projects" class="main-btn" aria-label="Mis proyectos">
+                        My Projects
+                    </button>
+                    <button id="btn-contact" class="main-btn" aria-label="Contacto">
+                        Contact Me
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="accessibility-panel">
+        <div id="accessibility-menu" role="dialog" aria-label="Opciones de accesibilidad">
+            <h3>Accesibilidad</h3>
+            <label class="a11y-option">
+                <input type="checkbox" id="a11y-reduce-motion" />
+                Reducir movimiento
+            </label>
+            <label class="a11y-option">
+                <input type="checkbox" id="a11y-epilepsy" />
+                Anti Epilepsia
+            </label>
+            <label class="a11y-option">
+                <input type="checkbox" id="a11y-high-contrast" />
+                Alto contraste
+            </label>
+            <label class="a11y-option">
+                <input type="checkbox" id="a11y-large-text" />
+                Texto grande
+            </label>
+        </div>
+
+        <button id="accessibility-trigger" aria-label="Opciones de accesibilidad" aria-controls="accessibility-menu"
+            aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="4" r="1" />
+                <path d="M9 9h6M12 9v11M9 20l3-3 3 3" />
+            </svg>
+            Accesibilidad
+        </button>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/cursor.js"></script>
+    <script src="js/parallax.js"></script>
+    <script src="js/tutorial.js"></script>
+    <script src="js/settings.js"></script>
+    <script src="js/accessibility.js"></script>
+    <script src="js/discord.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

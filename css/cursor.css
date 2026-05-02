@@ -1,0 +1,20 @@
+.cursor-trail-dot {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-accent);
+    pointer-events: none;
+    z-index: var(--z-cursor);
+    box-shadow: 0 0 6px var(--color-primary-glow), 0 0 12px var(--color-primary-glow-soft);
+    transform: translate(-50%, -50%);
+    will-change: left, top, opacity, transform;
+}
+
+.cursor-dot-main {
+    width: 6px;
+    height: 6px;
+    background: #ffffff;
+    mix-blend-mode: screen;
+    box-shadow: 0 0 8px #fff, 0 0 14px var(--color-accent);
+}

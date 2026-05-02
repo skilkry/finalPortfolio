@@ -1,0 +1,83 @@
+#settings-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    clip-path: polygon(14px 0%, 100% 0%, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0% 100%, 0% 14px);
+    z-index: var(--z-menu);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.97);
+    transform-origin: top right;
+    transition:
+        opacity var(--transition-normal),
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+    box-shadow: var(--glow-md);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+#settings-menu.open {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0) scale(1);
+    box-shadow: var(--glow-lg);
+}
+
+#settings-menu::before {
+    content: 'SYSTEM';
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    color: var(--color-primary-bright);
+    text-shadow: var(--glow-text);
+    margin-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--spacing-sm);
+}
+
+.settings-link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--color-text-dim);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 1px solid transparent;
+    clip-path: polygon(6px 0%, 100% 0%, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0% 100%, 0% 6px);
+    transition:
+        color var(--transition-fast),
+        border-color var(--transition-fast),
+        background var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.settings-link::before {
+    content: '▸';
+    font-size: 0.7rem;
+    color: var(--color-primary-bright);
+    transition: transform var(--transition-fast);
+}
+
+.settings-link:hover {
+    color: var(--color-accent);
+    border-color: var(--color-border);
+    background: var(--color-surface-hover);
+}
+
+.settings-link:hover::before {
+    transform: translateX(3px);
+}

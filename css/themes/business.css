@@ -1,0 +1,26 @@
+[data-theme="business"] {
+    --color-bg: #f4f6f9;
+    --color-bg-alt: #ffffff;
+    --color-primary: #1a56db;
+    --color-primary-bright: #1e40af;
+    --color-primary-dim: #93c5fd;
+    --color-primary-glow: rgba(26, 86, 219, 0.2);
+    --color-primary-glow-soft: rgba(26, 86, 219, 0.08);
+    --color-accent: #0ea5e9;
+    --color-accent-alt: #38bdf8;
+    --color-text: #111827;
+    --color-text-dim: #6b7280;
+    --color-text-muted: #d1d5db;
+    --color-grid: rgba(26, 86, 219, 0.06);
+    --color-grid-bright: rgba(26, 86, 219, 0.12);
+    --color-border: rgba(26, 86, 219, 0.18);
+    --color-border-bright: rgba(26, 86, 219, 0.45);
+    --color-surface: rgba(255, 255, 255, 0.96);
+    --color-surface-hover: rgba(26, 86, 219, 0.05);
+    --color-done: rgba(200, 210, 230, 0.5);
+
+    --glow-sm: 0 1px 4px rgba(0, 0, 0, 0.12);
+    --glow-md: 0 2px 12px rgba(0, 0, 0, 0.16);
+    --glow-lg: 0 4px 24px rgba(0, 0, 0, 0.18);
+    --glow-text: none;
+}

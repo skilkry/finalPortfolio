@@ -1,0 +1,25 @@
+#tutorial-progress {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.progress-dot {
+    width: 28px;
+    height: 3px;
+    background: var(--color-text-muted);
+    transition: background var(--transition-normal), box-shadow var(--transition-normal);
+    clip-path: polygon(4px 0%, 100% 0%, calc(100% - 4px) 100%, 0% 100%);
+}
+
+.progress-dot.active {
+    background: var(--color-accent);
+    box-shadow: 0 0 8px var(--color-primary-glow);
+}
+
+.progress-dot.done {
+    background: var(--color-primary-dim);
+    box-shadow: none;
+}
